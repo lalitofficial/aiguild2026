@@ -1,0 +1,9 @@
+jupyterlab
+numpy
+pandas
+pyarrow
+dask[dataframe]
+scikit-learn
+lightgbm
+catboost
+xgboost
